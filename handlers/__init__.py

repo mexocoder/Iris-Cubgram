@@ -1,0 +1,5 @@
+from .economy import router as economy_router
+from .moderation import router as moderation_router
+from .rp_and_games import router as rp_and_games_router
+
+routers = [moderation_router, economy_router, rp_and_games_router]
